@@ -2,6 +2,24 @@
 
 # Vertiso Memory plugin changelog
 
+## 1.8.0 — 2026-11-30
+
+- Add related_memories to get_memory and GET /v1/memories/:id: up to five
+  memories that describe the same thing as part of this one, supersede part of
+  it, or that this one supersedes, each with a one-sentence share of this
+  memory's fragments. A supersession follows its chain to the latest memory.
+- Add the compare_with parameter to get_memory and GET /v1/memories/:id. It
+  returns each side's same_instance, superseded, supersedes, and unique share,
+  and the texts behind the direct links between the two memories.
+- Add related_summary to list_recent, search, GET /v1/memories, and POST
+  /v1/search rows when another memory relates.
+- Tell agents to write what is true now with remember, even when an older memory
+  says otherwise, and to use update_memory only to correct a wrong record. The
+  system shows memories that describe the same thing or replace each other; it
+  never changes the older memory.
+- Show the same relations on the web memory page and in vmem show, vmem ls, and
+  vmem search. vmem show --compare <id> shows the pair detail.
+
 ## 1.7.0 — 2026-11-19
 
 - Nest tags of every type up to four levels. In a typed tag the first colon ends

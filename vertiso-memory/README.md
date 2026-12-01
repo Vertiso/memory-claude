@@ -58,8 +58,8 @@ of each session:
 > - `recall` before planning or answering anything that may depend on
 >   earlier context. Look it up instead of asking me to repeat it.
 > - `remember` durable decisions, preferences, constraints, and project
->   state the moment they land. `update_memory` rather than writing a
->   near-duplicate.
+>   state the moment they land, even when an older memory says
+>   otherwise. Use `update_memory` only to correct a wrong record.
 > - Offer a handoff before the session ends, compacts, or moves to
 >   another tool.
 <!-- END bootstrap-instruction -->
