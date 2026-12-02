@@ -7,8 +7,24 @@ checkpoints, with browser OAuth and no API key to paste.
 
 ## Install the complete plugin
 
-For Claude.ai web chat, Claude Desktop Chat, and Cowork, add Vertiso's public
-plugin marketplace:
+Vertiso Memory is in Anthropic's plugin directory. For Claude.ai web chat,
+Claude Desktop Chat, and Cowork, add it from the directory:
+
+```text
+Customize → Plugins → Discover
+Open Vertiso Memory, then select Add
+Open the plugin's Connectors tab and connect Vertiso Memory
+```
+
+This installs the remote MCP server and the four session skills (`checkpoint`,
+`handoff`, `handoff-resume`, and `wrap-up`, namespaced as
+`/vertiso-memory:<skill>`). Adding the plugin does not sign you in; the
+Connectors tab starts the browser sign-in.
+
+### Install from the GitHub marketplace
+
+If you prefer GitHub, or do not see the directory, add Vertiso's public plugin
+marketplace:
 
 ```text
 Customize → Plugins → Personal plugins → + → Add marketplace
@@ -16,10 +32,6 @@ Choose Add from a repository
 Repository: https://github.com/Vertiso/memory-claude
 Sync, open Vertiso Memory, then select Install
 ```
-
-This installs the remote MCP server and the four session skills (`checkpoint`,
-`handoff`, `handoff-resume`, and `wrap-up`, namespaced as
-`/vertiso-memory:<skill>`).
 
 ## Claude Desktop
 
@@ -32,6 +44,14 @@ Memory from the configured marketplace.
 ## Claude Code CLI
 
 Install the same plugin from the terminal client:
+
+```text
+/plugin install vertiso-memory@anthropic-plugin-directory
+```
+
+If you added the plugin in Claude.ai, Claude Code downloads it as a synced
+plugin when you sign in with the same account, so you can skip this step. On a
+build without the directory, add Vertiso's GitHub marketplace instead:
 
 ```text
 /plugin marketplace add Vertiso/memory-claude
