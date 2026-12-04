@@ -18,7 +18,7 @@ body:
       label: Client
       options:
         - Claude Code
-        - Cursor
+        - Grok Build (formerly Cursor)
         - Codex
         - VS Code & GitHub Copilot
         - JetBrains IDEs
