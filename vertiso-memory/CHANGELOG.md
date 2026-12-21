@@ -2,6 +2,33 @@
 
 # Vertiso Memory plugin changelog
 
+## 2.0.0 — 2026-12-06
+
+- Merge the action and project types and the old measurable intent type into one
+  intent type. Stored memories keep their text and ids.
+- Rename list_actions, complete_action, and purge_actions to list_intents,
+  complete_intent, and purge_intents. A call by an old name works until 2.2.0
+  and returns renamed_tool with the new name.
+- Accept the types action, project, and objective on a write until 2.2.0, saved
+  as intent. A read filter with an old type name finds the new type. A write
+  with type intent stores work to do. For a measurable outcome, name the measure
+  in the body of the intent. list_intents with measured set to true lists the
+  intents that carry a measure, each with its measurable_outcomes.
+- Rename the hello keys to open_intents and active_objectives, and remove the
+  projects key. Use list_tags for projects.
+- Rename the field that says what to do from action to directive, in
+  list_intents, complete_intent, and GET /v1/intents.
+- Move /v1/actions to /v1/intents and vmem actions to vmem intents. The old path
+  and verb work until 2.2.0.
+- Rename the web pages: the Actions board is the Intents board at /intents, and
+  the old Intents page is Objectives at /objectives.
+- Add the paused status. Paused work is not closed and is not in the open work.
+  complete_intent with status paused sets it, and list_intents with status
+  paused lists it. An intent that the text says waits on something starts as
+  blocked, with blocked_on.
+- Update the checkpoint and wrap-up skills for the one work type. A project is
+  an intent memory that declares a project tag.
+
 ## 1.8.0 — 2026-11-30
 
 - Add related_memories to get_memory and GET /v1/memories/:id: up to five
