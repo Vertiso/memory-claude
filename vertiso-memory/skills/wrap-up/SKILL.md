@@ -183,8 +183,9 @@ meaningless, stop and ask the user for a sanitized replacement.
    is itself the durable record of the close.
 7. **Write the wrap-up memory** via `remember`: pass `type: "observation"` and
    `metadata: { kind: "wrap-up", scope: <the session's primary scope, a git
-   branch or project name, if any> }`. (`remember` has no top-level `scope`
-   argument; scope travels inside `metadata`.) Cite evidence inline (the
+   branch or project name, if any> }`. (`remember`'s top-level `scope` is the
+   memory visibility enum `tagged`/`user`, not a freeform workstream label; the
+   wrap-up workstream `scope` travels inside `metadata`.) Cite evidence inline (the
    artifact reference — a commit SHA / PR URL for code, or the published /
    signed / delivered artifact otherwise; a memory ID) and use the
    `[anchor](vertiso-memory://memories/{id})` link format for every vmem
