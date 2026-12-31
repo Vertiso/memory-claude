@@ -2,6 +2,11 @@
 
 # Vertiso Memory plugin changelog
 
+## 2.0.1 — 2026-12-30
+
+- Explain in the wrap-up skill that the scope option of remember accepts only
+  tagged or user, and that the scope of a wrap-up goes in metadata.
+
 ## 2.0.0 — 2026-12-06
 
 - Merge the action and project types and the old measurable intent type into one
